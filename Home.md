@@ -1,4 +1,4 @@
-### Welcome to the The-Pass wiki!
+### Welcome to the Pass wiki!
 
 This is based on the website, Flickr.
 
